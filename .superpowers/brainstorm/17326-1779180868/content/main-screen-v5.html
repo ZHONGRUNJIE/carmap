@@ -1,0 +1,166 @@
+<h2>主界面原型 v5</h2>
+<p class="subtitle">榜单：半透明背景 + 无标题 + 扁平灰色点赞图标</p>
+
+<div style="display:flex;gap:20px;justify-content:center;flex-wrap:wrap;">
+
+<!-- 主界面 -->
+<div class="mockup" style="flex:0 0 auto;">
+  <div class="mockup-header">主界面</div>
+  <div class="mockup-body">
+    <div style="width:375px;background:#f5f5f5;border-radius:20px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.15);">
+      <div style="position:relative;height:620px;background:#E8F4FD;overflow:hidden;">
+        <!-- Map grid -->
+        <div style="position:absolute;inset:0;background:
+          linear-gradient(rgba(0,0,0,0.03) 1px,transparent 1px) 0 0 / 100% 20px,
+          linear-gradient(90deg,rgba(0,0,0,0.03) 1px,transparent 1px) 0 0 / 20px 100%;
+        "></div>
+        <!-- Roads -->
+        <div style="position:absolute;inset:0;">
+          <div style="position:absolute;top:50%;left:0;right:0;height:28px;background:rgba(200,200,200,0.5);"></div>
+          <div style="position:absolute;left:40%;top:0;bottom:0;width:28px;background:rgba(200,200,200,0.5);"></div>
+          <div style="position:absolute;left:65%;top:0;bottom:0;width:20px;background:rgba(200,200,200,0.4);"></div>
+        </div>
+
+        <!-- App name -->
+        <div style="position:absolute;top:12px;left:14px;color:rgba(0,0,0,0.45);font-size:13px;font-weight:500;">
+          广州停车助手
+        </div>
+
+        <!-- Parking markers with price -->
+        <div style="position:absolute;left:30%;top:18%;text-align:center;">
+          <div style="background:#FF6B35;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(255,107,53,0.4);">¥6/时</div>
+          <div style="width:8px;height:8px;background:#FF6B35;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:55%;top:28%;text-align:center;">
+          <div style="background:#4CAF50;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(76,175,80,0.4);">¥3/时</div>
+          <div style="width:8px;height:8px;background:#4CAF50;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:62%;top:48%;text-align:center;">
+          <div style="background:#FF6B35;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(255,107,53,0.4);">¥8/时</div>
+          <div style="width:8px;height:8px;background:#FF6B35;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:18%;top:52%;text-align:center;">
+          <div style="background:#4CAF50;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(76,175,80,0.4);">¥4/时</div>
+          <div style="width:8px;height:8px;background:#4CAF50;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:48%;top:64%;text-align:center;">
+          <div style="background:#FF9800;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(255,152,0,0.4);">¥5/时</div>
+          <div style="width:8px;height:8px;background:#FF9800;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+
+        <!-- User location -->
+        <div style="position:absolute;left:45%;top:42%;">
+          <div style="width:12px;height:12px;background:#007AFF;border-radius:50%;border:3px solid white;box-shadow:0 2px 8px rgba(0,122,255,0.5);"></div>
+        </div>
+
+        <!-- Ranking panel - semi-transparent, no title, flat like icon -->
+        <div style="position:absolute;top:12px;right:10px;background:rgba(0,0,0,0.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:12px;padding:8px 10px;font-size:11px;width:135px;color:white;">
+          <!-- Item 1 -->
+          <div style="display:flex;align-items:center;gap:5px;margin-bottom:5px;">
+            <span style="width:14px;text-align:center;font-size:10px;color:white;">1</span>
+            <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">天河城地下停车场</span>
+            <span style="display:flex;align-items:center;gap:2px;flex-shrink:0;">
+              <span style="color:rgba(255,255,255,0.8);font-size:10px;">12</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 22V11M2 13v7a2 2 0 0 0 2 2h12.4a2 2 0 0 0 1.94-1.52l2.4-10A2 2 0 0 0 18.8 8H14V3a1 1 0 0 0-1-1h-1a4 4 0 0 0-4 4v5"/></svg>
+            </span>
+          </div>
+          <!-- Item 2 -->
+          <div style="display:flex;align-items:center;gap:5px;margin-bottom:5px;">
+            <span style="width:14px;text-align:center;font-size:10px;color:rgba(255,255,255,0.6);">2</span>
+            <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">正佳广场停车场</span>
+            <span style="display:flex;align-items:center;gap:2px;flex-shrink:0;">
+              <span style="color:rgba(255,255,255,0.8);font-size:10px;">8</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 22V11M2 13v7a2 2 0 0 0 2 2h12.4a2 2 0 0 0 1.94-1.52l2.4-10A2 2 0 0 0 18.8 8H14V3a1 1 0 0 0-1-1h-1a4 4 0 0 0-4 4v5"/></svg>
+            </span>
+          </div>
+          <!-- Item 3 -->
+          <div style="display:flex;align-items:center;gap:5px;margin-bottom:5px;">
+            <span style="width:14px;text-align:center;font-size:10px;color:rgba(255,255,255,0.6);">3</span>
+            <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">体育西露天车场</span>
+            <span style="display:flex;align-items:center;gap:2px;flex-shrink:0;">
+              <span style="color:rgba(255,255,255,0.8);font-size:10px;">6</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 22V11M2 13v7a2 2 0 0 0 2 2h12.4a2 2 0 0 0 1.94-1.52l2.4-10A2 2 0 0 0 18.8 8H14V3a1 1 0 0 0-1-1h-1a4 4 0 0 0-4 4v5"/></svg>
+            </span>
+          </div>
+          <!-- Item 4 -->
+          <div style="display:flex;align-items:center;gap:5px;">
+            <span style="width:14px;text-align:center;font-size:10px;color:rgba(255,255,255,0.6);">4</span>
+            <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">万菱汇停车场</span>
+            <span style="display:flex;align-items:center;gap:2px;flex-shrink:0;">
+              <span style="color:rgba(255,255,255,0.8);font-size:10px;">5</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 22V11M2 13v7a2 2 0 0 0 2 2h12.4a2 2 0 0 0 1.94-1.52l2.4-10A2 2 0 0 0 18.8 8H14V3a1 1 0 0 0-1-1h-1a4 4 0 0 0-4 4v5"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Search box -->
+        <div style="position:absolute;bottom:40px;left:32px;right:32px;">
+          <div style="background:white;border-radius:20px;padding:8px 16px;display:flex;align-items:center;gap:6px;box-shadow:0 4px 16px rgba(0,0,0,0.13);">
+            <div style="width:14px;height:14px;border:2px solid #999;border-radius:50%;flex-shrink:0;"></div>
+            <span style="color:#bbb;font-size:13px;">去哪停车？</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 详情卡片 - 也更新点赞图标 -->
+<div class="mockup" style="flex:0 0 auto;">
+  <div class="mockup-header">点击停车场 - 底部详情（点赞图标同步更新）</div>
+  <div class="mockup-body">
+    <div style="width:375px;background:#f5f5f5;border-radius:20px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.15);">
+      <div style="position:relative;height:620px;background:#E8F4FD;overflow:hidden;">
+        <div style="position:absolute;inset:0;background:rgba(0,0,0,0.15);"></div>
+        <div style="position:absolute;inset:0;background:
+          linear-gradient(rgba(0,0,0,0.03) 1px,transparent 1px) 0 0 / 100% 20px,
+          linear-gradient(90deg,rgba(0,0,0,0.03) 1px,transparent 1px) 0 0 / 20px 100%;
+        "></div>
+
+        <div style="position:absolute;bottom:0;left:0;right:0;background:white;border-radius:20px 20px 0 0;padding:20px;box-shadow:0 -4px 20px rgba(0,0,0,0.1);">
+          <div style="width:36px;height:4px;background:#ddd;border-radius:2px;margin:0 auto 12px;"></div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+            <h3 style="margin:0;font-size:18px;color:#333;">天河城地下停车场</h3>
+            <span style="font-size:22px;font-weight:bold;color:#FF6B35;">¥6/时</span>
+          </div>
+
+          <div style="display:flex;gap:16px;color:#999;font-size:12px;margin-bottom:16px;">
+            <span>距目的地 200m</span>
+            <span>封顶 ¥48/天</span>
+            <span>车位约 200</span>
+          </div>
+
+          <!-- Like / Dislike - flat gray icons -->
+          <div style="display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid #f0f0f0;">
+            <span style="color:#999;font-size:12px;">有参考价值吗？</span>
+            <div style="display:flex;align-items:center;gap:4px;padding:6px 14px;border-radius:16px;background:#f5f5f5;color:#666;font-weight:500;font-size:13px;cursor:pointer;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 22V11M2 13v7a2 2 0 0 0 2 2h12.4a2 2 0 0 0 1.94-1.52l2.4-10A2 2 0 0 0 18.8 8H14V3a1 1 0 0 0-1-1h-1a4 4 0 0 0-4 4v5"/></svg>
+              <span>12</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:4px;padding:6px 14px;border-radius:16px;background:#f5f5f5;color:#666;font-weight:500;font-size:13px;cursor:pointer;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2v11m5-2v7a2 2 0 0 1-2 2H7.6a2 2 0 0 1-1.94-1.52l-2.4-10A2 2 0 0 1 5.2 8H10V3a1 1 0 0 1 1-1h1a4 4 0 0 1 4 4v5"/></svg>
+              <span>2</span>
+            </div>
+          </div>
+
+          <div style="text-align:center;padding-top:8px;">
+            <span style="color:#007AFF;font-size:12px;">💰 价格不对？点此纠错</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="section">
+  <h3>v5 改动</h3>
+  <ul>
+    <li>榜单背景改为<strong>半透明毛玻璃</strong>效果，不再遮挡地图</li>
+    <li><strong>去掉了标题</strong>，直接展示排名+名称+点赞数，一目了然</li>
+    <li>点赞图标改为<strong>扁平线性 SVG 图标</strong>（类似主流社交平台风格）</li>
+    <li>详情卡片的点赞/拉踩按钮也同步改为扁平灰色风格</li>
+  </ul>
+</div>

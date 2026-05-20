@@ -1,0 +1,119 @@
+.report-page {
+  min-height: 100vh;
+  background: var(--color-bg);
+  padding: 24px;
+}
+
+/* 顶部导航 */
+.report-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.back-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  flex-shrink: 0;
+}
+
+.back-icon {
+  width: 20px;
+  height: 20px;
+  opacity: 0.5;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUMxOTE3IiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICA8cGF0aCBkPSJNMTUgMThsLTYtNiA2LTYiLz4KPC9zdmc+Cg==);
+}
+
+.report-nav-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+/* 卡片 */
+.report-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  box-shadow: var(--shadow-card);
+}
+
+.report-label {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  margin-bottom: 6px;
+  margin-top: 22px;
+  text-transform: uppercase;
+}
+
+.report-label:first-child {
+  margin-top: 0;
+}
+
+.report-name {
+  font-size: 22px;
+  font-weight: 750;
+  color: var(--color-text);
+  line-height: 1.3;
+}
+
+.current-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-danger);
+}
+
+.price-input {
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  font-size: 17px;
+  margin-top: 6px;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-weight: 550;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.price-input:focus {
+  border-color: var(--color-primary);
+  background: var(--color-surface);
+}
+
+.submit-btn {
+  margin-top: 28px;
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: var(--radius-md);
+  font-size: 17px;
+  font-weight: 700;
+  padding: 14px 0;
+  letter-spacing: 0.5px;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.submit-btn:active {
+  transform: scale(0.97);
+  background: #0A5F63;
+}
+
+/* 提示文字 */
+.report-hint {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}

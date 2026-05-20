@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.cloudbase.net/cli/cloudbaserc.schema.json",
+  "envId": "cloud1-d8gynwukpbf441396",
+  "functionRoot": "cloud/functions",
+  "functions": [
+    {
+      "name": "searchParking",
+      "timeout": 10,
+      "runtime": "Nodejs18.15",
+      "handler": "index.main"
+    },
+    {
+      "name": "getRanking",
+      "timeout": 5,
+      "runtime": "Nodejs18.15",
+      "handler": "index.main"
+    },
+    {
+      "name": "voteParking",
+      "timeout": 5,
+      "runtime": "Nodejs18.15",
+      "handler": "index.main"
+    },
+    {
+      "name": "reportPrice",
+      "timeout": 5,
+      "runtime": "Nodejs18.15",
+      "handler": "index.main"
+    },
+    {
+      "name": "login",
+      "timeout": 5,
+      "runtime": "Nodejs18.15",
+      "handler": "index.main"
+    }
+  ]
+}

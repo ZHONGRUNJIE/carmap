@@ -1,0 +1,157 @@
+<h2>主界面原型 v4</h2>
+<p class="subtitle">新增：停车场榜单 + 点赞/拉踩功能</p>
+
+<div style="display:flex;gap:20px;justify-content:center;flex-wrap:wrap;">
+
+<!-- 主界面 -->
+<div class="mockup" style="flex:0 0 auto;">
+  <div class="mockup-header">主界面</div>
+  <div class="mockup-body">
+    <div style="width:375px;background:#f5f5f5;border-radius:20px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.15);">
+      <div style="position:relative;height:620px;background:#E8F4FD;overflow:hidden;">
+        <!-- Map grid -->
+        <div style="position:absolute;inset:0;background:
+          linear-gradient(rgba(0,0,0,0.03) 1px,transparent 1px) 0 0 / 100% 20px,
+          linear-gradient(90deg,rgba(0,0,0,0.03) 1px,transparent 1px) 0 0 / 20px 100%;
+        "></div>
+        <!-- Roads -->
+        <div style="position:absolute;inset:0;">
+          <div style="position:absolute;top:50%;left:0;right:0;height:28px;background:rgba(200,200,200,0.5);"></div>
+          <div style="position:absolute;left:40%;top:0;bottom:0;width:28px;background:rgba(200,200,200,0.5);"></div>
+          <div style="position:absolute;left:65%;top:0;bottom:0;width:20px;background:rgba(200,200,200,0.4);"></div>
+        </div>
+
+        <!-- App name -->
+        <div style="position:absolute;top:12px;left:14px;color:rgba(0,0,0,0.45);font-size:13px;font-weight:500;">
+          广州停车助手
+        </div>
+
+        <!-- Parking markers with price -->
+        <div style="position:absolute;left:30%;top:18%;text-align:center;">
+          <div style="background:#FF6B35;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(255,107,53,0.4);">¥6/时</div>
+          <div style="width:8px;height:8px;background:#FF6B35;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:55%;top:28%;text-align:center;">
+          <div style="background:#4CAF50;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(76,175,80,0.4);">¥3/时</div>
+          <div style="width:8px;height:8px;background:#4CAF50;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:62%;top:48%;text-align:center;">
+          <div style="background:#FF6B35;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(255,107,53,0.4);">¥8/时</div>
+          <div style="width:8px;height:8px;background:#FF6B35;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:18%;top:52%;text-align:center;">
+          <div style="background:#4CAF50;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(76,175,80,0.4);">¥4/时</div>
+          <div style="width:8px;height:8px;background:#4CAF50;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:48%;top:64%;text-align:center;">
+          <div style="background:#FF9800;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(255,152,0,0.4);">¥5/时</div>
+          <div style="width:8px;height:8px;background:#FF9800;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+
+        <!-- User location -->
+        <div style="position:absolute;left:45%;top:42%;">
+          <div style="width:12px;height:12px;background:#007AFF;border-radius:50%;border:3px solid white;box-shadow:0 2px 8px rgba(0,122,255,0.5);"></div>
+        </div>
+
+        <!-- Ranking panel - replaces old legend -->
+        <div style="position:absolute;top:12px;right:10px;background:white;border-radius:12px;padding:10px 12px;box-shadow:0 2px 12px rgba(0,0,0,0.12);font-size:11px;width:130px;">
+          <div style="display:flex;align-items:center;gap:4px;margin-bottom:8px;border-bottom:1px solid #f0f0f0;padding-bottom:6px;">
+            <span style="font-size:13px;">🏆</span>
+            <span style="font-weight:600;color:#333;">好评榜</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;margin-bottom:6px;">
+            <span style="color:#FF6B35;font-weight:bold;font-size:12px;width:14px;">1</span>
+            <span style="flex:1;color:#333;">天河城地下停车场</span>
+            <span style="color:#4CAF50;font-size:10px;">👍12</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;margin-bottom:6px;">
+            <span style="color:#FF9800;font-weight:bold;font-size:12px;width:14px;">2</span>
+            <span style="flex:1;color:#333;">正佳广场停车场</span>
+            <span style="color:#4CAF50;font-size:10px;">👍8</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;margin-bottom:6px;">
+            <span style="color:#999;font-weight:bold;font-size:12px;width:14px;">3</span>
+            <span style="flex:1;color:#333;">体育西露天车场</span>
+            <span style="color:#4CAF50;font-size:10px;">👍6</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;">
+            <span style="color:#999;font-size:12px;width:14px;">4</span>
+            <span style="flex:1;color:#333;">万菱汇停车场</span>
+            <span style="color:#4CAF50;font-size:10px;">👍5</span>
+          </div>
+        </div>
+
+        <!-- Search box -->
+        <div style="position:absolute;bottom:40px;left:32px;right:32px;">
+          <div style="background:white;border-radius:20px;padding:8px 16px;display:flex;align-items:center;gap:6px;box-shadow:0 4px 16px rgba(0,0,0,0.13);">
+            <div style="width:14px;height:14px;border:2px solid #999;border-radius:50%;flex-shrink:0;"></div>
+            <span style="color:#bbb;font-size:13px;">去哪停车？</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 点击停车场后的详情卡片 -->
+<div class="mockup" style="flex:0 0 auto;">
+  <div class="mockup-header">点击停车场标记后 - 底部弹出详情</div>
+  <div class="mockup-body">
+    <div style="width:375px;background:#f5f5f5;border-radius:20px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.15);">
+      <div style="position:relative;height:620px;background:#E8F4FD;overflow:hidden;">
+        <!-- Map dimmed -->
+        <div style="position:absolute;inset:0;background:rgba(0,0,0,0.15);"></div>
+        <div style="position:absolute;inset:0;background:
+          linear-gradient(rgba(0,0,0,0.03) 1px,transparent 1px) 0 0 / 100% 20px,
+          linear-gradient(90deg,rgba(0,0,0,0.03) 1px,transparent 1px) 0 0 / 20px 100%;
+        "></div>
+
+        <!-- Bottom detail card -->
+        <div style="position:absolute;bottom:0;left:0;right:0;background:white;border-radius:20px 20px 0 0;padding:20px;box-shadow:0 -4px 20px rgba(0,0,0,0.1);">
+          <!-- Drag handle -->
+          <div style="width:36px;height:4px;background:#ddd;border-radius:2px;margin:0 auto 12px;"></div>
+
+          <!-- Name + price row -->
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+            <h3 style="margin:0;font-size:18px;color:#333;">天河城地下停车场</h3>
+            <span style="font-size:22px;font-weight:bold;color:#FF6B35;">¥6/时</span>
+          </div>
+
+          <!-- Info row -->
+          <div style="display:flex;gap:16px;color:#999;font-size:12px;margin-bottom:16px;">
+            <span>距目的地 200m</span>
+            <span>封顶 ¥48/天</span>
+            <span>车位约 200</span>
+          </div>
+
+          <!-- Like / Dislike row -->
+          <div style="display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid #f0f0f0;">
+            <span style="color:#999;font-size:12px;">这个停车场怎么样？</span>
+            <div style="display:flex;align-items:center;gap:4px;padding:6px 14px;border-radius:16px;background:#f6fdf6;color:#4CAF50;font-weight:600;font-size:14px;cursor:pointer;">
+              👍 12
+            </div>
+            <div style="display:flex;align-items:center;gap:4px;padding:6px 14px;border-radius:16px;background:#fdf6f6;color:#FF6B35;font-weight:600;font-size:14px;cursor:pointer;">
+              👎 2
+            </div>
+          </div>
+
+          <!-- Report price button -->
+          <div style="text-align:center;padding-top:8px;">
+            <span style="color:#007AFF;font-size:12px;">💰 价格不对？点此纠错</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="section">
+  <h3>v4 新增设计</h3>
+  <ul>
+    <li><strong>右上角榜单</strong> — 替换原来的颜色图例，显示好评前4名的停车场</li>
+    <li><strong>点赞/拉踩</strong> — 点击停车场后，底部弹出详情卡片，有 👍 👎 按钮</li>
+    <li><strong>纠错入口</strong> — 卡片底部有"价格不对？点此纠错"链接</li>
+  </ul>
+</div>

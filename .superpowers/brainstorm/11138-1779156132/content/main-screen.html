@@ -1,0 +1,101 @@
+<h2>小程序主界面原型</h2>
+<p class="subtitle">打开小程序看到的第一屏：地图 + 底部搜索框</p>
+
+<div class="mockup">
+  <div class="mockup-header">主界面 - 手机屏幕模拟</div>
+  <div class="mockup-body">
+    <div style="max-width:375px;margin:0 auto;background:#f5f5f5;border-radius:20px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.15);">
+      <!-- Status bar -->
+      <div style="background:#07C160;color:white;padding:12px 16px 8px;text-align:center;font-size:12px;">
+        广州停车场助手
+      </div>
+      <!-- Map area -->
+      <div style="position:relative;height:500px;background:#E8F4FD;overflow:hidden;">
+        <!-- Map grid lines -->
+        <div style="position:absolute;inset:0;background:
+          linear-gradient(rgba(0,0,0,0.03) 1px,transparent 1px) 0 0 / 100% 20px,
+          linear-gradient(90deg,rgba(0,0,0,0.03) 1px,transparent 1px) 0 0 / 20px 100%;
+        "></div>
+        <!-- Roads -->
+        <div style="position:absolute;top:0;left:0;right:0;bottom:0;">
+          <div style="position:absolute;top:50%;left:0;right:0;height:30px;background:rgba(200,200,200,0.5);"></div>
+          <div style="position:absolute;left:40%;top:0;bottom:0;width:30px;background:rgba(200,200,200,0.5);"></div>
+          <div style="position:absolute;left:65%;top:0;bottom:0;width:20px;background:rgba(200,200,200,0.4);"></div>
+        </div>
+        <!-- Parking markers -->
+        <div style="position:absolute;left:30%;top:25%;text-align:center;">
+          <div style="background:#FF6B35;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(255,107,53,0.4);">¥6/时</div>
+          <div style="width:8px;height:8px;background:#FF6B35;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:55%;top:35%;text-align:center;">
+          <div style="background:#4CAF50;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(76,175,80,0.4);">¥3/时</div>
+          <div style="width:8px;height:8px;background:#4CAF50;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:65%;top:55%;text-align:center;">
+          <div style="background:#FF6B35;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(255,107,53,0.4);">¥8/时</div>
+          <div style="width:8px;height:8px;background:#FF6B35;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:20%;top:60%;text-align:center;">
+          <div style="background:#4CAF50;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(76,175,80,0.4);">¥4/时</div>
+          <div style="width:8px;height:8px;background:#4CAF50;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <div style="position:absolute;left:50%;top:70%;text-align:center;">
+          <div style="background:#FF9800;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold;white-space:nowrap;box-shadow:0 2px 6px rgba(255,152,0,0.4);">¥5/时</div>
+          <div style="width:8px;height:8px;background:#FF9800;border-radius:50%;margin:2px auto 0;"></div>
+        </div>
+        <!-- Blue dot (user location) -->
+        <div style="position:absolute;left:45%;top:48%;">
+          <div style="width:12px;height:12px;background:#007AFF;border-radius:50%;border:3px solid white;box-shadow:0 2px 8px rgba(0,122,255,0.5);"></div>
+        </div>
+
+        <!-- Search box floating on map -->
+        <div style="position:absolute;top:16px;left:16px;right:16px;">
+          <div style="background:white;border-radius:24px;padding:12px 20px;display:flex;align-items:center;gap:8px;box-shadow:0 4px 16px rgba(0,0,0,0.12);">
+            <div style="width:18px;height:18px;border:2px solid #999;border-radius:50%;flex-shrink:0;"></div>
+            <span style="color:#999;font-size:14px;">搜索目的地，查看附近停车场...</span>
+          </div>
+        </div>
+
+        <!-- Price legend -->
+        <div style="position:absolute;top:75px;right:16px;background:white;border-radius:12px;padding:8px 12px;box-shadow:0 2px 8px rgba(0,0,0,0.1);font-size:11px;">
+          <div style="display:flex;align-items:center;gap:6px;margin-bottom:5px;">
+            <span style="display:inline-block;width:10px;height:10px;background:#4CAF50;border-radius:50%;"></span>
+            <span>¥3-4/时 便宜</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;margin-bottom:5px;">
+            <span style="display:inline-block;width:10px;height:10px;background:#FF9800;border-radius:50%;"></span>
+            <span>¥5-7/时 中等</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;">
+            <span style="display:inline-block;width:10px;height:10px;background:#FF6B35;border-radius:50%;"></span>
+            <span>¥8+/时 较贵</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>核心交互说明</h3>
+  <div class="pros-cons">
+    <div class="pros">
+      <h4>设计决策</h4>
+      <ul>
+        <li>打开即地图，零操作门槛</li>
+        <li>搜索框在地图上方，不遮挡主要视野</li>
+        <li>停车场价格直接标在地图标记上，一目了然</li>
+        <li>颜色区分便宜/中等/贵，一眼能判断</li>
+        <li>右下角图例辅助理解颜色含义</li>
+      </ul>
+    </div>
+    <div class="cons">
+      <h4>需要确认的</h4>
+      <ul>
+        <li>搜索框放顶部 vs 底部？目前画的是顶部</li>
+        <li>价格标签直接标在地图上会不会太密？</li>
+        <li>需要显示停车场名称还是只显示价格？</li>
+      </ul>
+    </div>
+  </div>
+</div>

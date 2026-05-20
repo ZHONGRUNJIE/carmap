@@ -1,0 +1,118 @@
+<view class="container">
+  <map
+    id="parkingMap"
+    class="map"
+    latitude="{{latitude}}"
+    longitude="{{longitude}}"
+    scale="{{scale}}"
+    markers="{{markers}}"
+    show-location="{{true}}"
+    bindmarkertap="onMarkerTap"
+    bindcallouttap="onMarkerTap"
+    bindregionchange="onRegionChange"
+  />
+
+  <!-- 左上角名称角标 -->
+  <view class="app-name">广州停车助手</view>
+
+  <!-- 右上角榜单 -->
+  <view class="ranking-panel" wx:if="{{ranking.length}}">
+    <view class="ranking-header">热门低价</view>
+    <view
+      class="ranking-item"
+      wx:for="{{ranking}}"
+      wx:key="_id"
+    >
+      <text class="ranking-index rank-{{index + 1}}">{{index + 1}}</text>
+      <text class="ranking-name">{{item.name}}</text>
+      <view class="ranking-vote">
+        <view class="thumb-icon thumb-up-icon" />
+        <text>{{item.up_votes}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部搜索框 -->
+  <view class="search-bar">
+    <view class="search-icon search-icon-img" />
+    <input
+      class="search-input"
+      placeholder="去哪停车？"
+      bindconfirm="onSearch"
+      confirm-type="search"
+    />
+  </view>
+
+  <!-- 底部详情浮层 -->
+  <view class="detail-overlay" wx:if="{{showDetail}}" bindtap="closeDetail">
+    <view class="detail-card" catchtap="">
+      <view class="detail-handle" />
+
+      <view class="detail-header">
+        <view class="detail-name">{{selectedParking.name}}</view>
+        <view class="detail-area">{{selectedParking.area}} · {{selectedParking.charge_type || '收费未知'}}</view>
+      </view>
+
+      <!-- 价格区 -->
+      <view class="price-row">
+        <view class="price-block">
+          <text class="price-label">时薪</text>
+          <text class="price-value">¥{{selectedParking.hourly_rate || '?'}}/时</text>
+        </view>
+        <view class="price-block">
+          <text class="price-label">24h封顶</text>
+          <text class="price-value">¥{{selectedParking.daily_cap || '?'}}</text>
+        </view>
+        <view class="price-block">
+          <text class="price-label">车位</text>
+          <text class="price-value">{{selectedParking.capacity || '?'}}</text>
+        </view>
+      </view>
+
+      <!-- 原始收费描述 -->
+      <view class="fee-desc" wx:if="{{selectedParking.day_fee_text}}">
+        <text>日间：{{selectedParking.day_fee_text}}</text>
+      </view>
+
+      <!-- 设施标签 -->
+      <view class="facility-tags" wx:if="{{selectedParking.has_public_toilets || selectedParking.ev_fast_chargers || selectedParking.ev_slow_chargers}}">
+        <view class="tag" wx:if="{{selectedParking.has_public_toilets}}">
+          <view class="tag-icon toilet-icon" />洗手间
+        </view>
+        <view class="tag" wx:if="{{selectedParking.ev_fast_chargers > 0}}">
+          <view class="tag-icon bolt-icon" />快充 {{selectedParking.ev_fast_chargers}}桩
+        </view>
+        <view class="tag" wx:if="{{selectedParking.ev_slow_chargers > 0}}">
+          <view class="tag-icon plug-icon" />慢充 {{selectedParking.ev_slow_chargers}}桩
+        </view>
+      </view>
+
+      <view class="detail-divider" />
+
+      <!-- 地址 -->
+      <view class="address-text">{{selectedParking.address}}</view>
+
+      <view class="detail-divider" />
+
+      <!-- 是否推荐 -->
+      <view class="vote-row">
+        <text class="vote-label">值得停吗？</text>
+        <view class="vote-btn {{userVote === 'up' ? 'voted up-voted' : ''}}" data-type="up" bindtap="doVote">
+          <view class="vote-icon vote-up-icon" />
+          <text class="vote-count">{{selectedParking.up_votes}}</text>
+        </view>
+        <view class="vote-btn {{userVote === 'down' ? 'voted down-voted' : ''}}" data-type="down" bindtap="doVote">
+          <view class="vote-icon vote-down-icon" />
+          <text class="vote-count">{{selectedParking.down_votes}}</text>
+        </view>
+      </view>
+
+      <view class="detail-divider" />
+
+      <!-- 纠错入口 -->
+      <view class="report-link" bindtap="goReport">
+        <text>价格不对？点此纠错</text>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,213 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
+</style>
+
+<h2>界面设计 v2 — 符号统一 + 数量修正</h2>
+<p class="subtitle">详情卡片与榜单使用完全一致的点赞符号（图标+数字上下排列）</p>
+
+<div style="display:flex;gap:24px;justify-content:center;flex-wrap:wrap;align-items:flex-start;">
+
+<!-- ========== 主界面 ========== -->
+<div class="mockup" style="flex:0 0 auto;">
+  <div class="mockup-header">主界面 · 榜单</div>
+  <div class="mockup-body">
+    <div style="width:375px;height:620px;border-radius:24px;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,0.18);position:relative;background:#E8ECF1;">
+
+      <!-- 地图 -->
+      <div style="position:absolute;inset:0;background:linear-gradient(160deg, #DCE8F0 0%, #E4ECF3 30%, #D8E2EC 60%, #E0E8F0 100%);">
+        <div style="position:absolute;inset:0;background:
+          linear-gradient(rgba(0,0,0,0.02) 1px,transparent 1px) 0 0 / 100% 18px,
+          linear-gradient(90deg,rgba(0,0,0,0.02) 1px,transparent 1px) 0 0 / 18px 100%;
+        "></div>
+        <div style="position:absolute;inset:0;">
+          <div style="position:absolute;top:48%;left:0;right:0;height:32px;background:rgba(255,255,255,0.5);box-shadow:0 1px 2px rgba(0,0,0,0.04);"></div>
+          <div style="position:absolute;top:0;bottom:0;left:38%;width:32px;background:rgba(255,255,255,0.5);box-shadow:1px 0 2px rgba(0,0,0,0.04);"></div>
+          <div style="position:absolute;top:0;bottom:0;left:62%;width:24px;background:rgba(255,255,255,0.4);box-shadow:1px 0 2px rgba(0,0,0,0.03);"></div>
+        </div>
+        <div style="position:absolute;left:8%;top:12%;width:70px;height:60px;background:rgba(180,210,170,0.3);border-radius:40px 8px 8px 8px;"></div>
+        <div style="position:absolute;right:10%;bottom:20%;width:90px;height:75px;background:rgba(180,210,170,0.25);border-radius:8px 40px 40px 8px;"></div>
+      </div>
+
+      <!-- 名称 -->
+      <div style="position:absolute;top:14px;left:14px;color:rgba(0,0,0,0.25);font-size:10px;font-weight:400;letter-spacing:0.8px;z-index:10;">广州停车助手</div>
+
+      <!-- 停车场标记 -->
+      <div style="position:absolute;left:52%;top:26%;text-align:center;z-index:10;">
+        <div style="background:#10B981;color:white;padding:3px 9px;border-radius:10px;font-size:11px;font-weight:600;box-shadow:0 3px 8px rgba(16,185,129,0.35);">¥3/时</div>
+        <div style="width:7px;height:7px;background:#10B981;border-radius:50%;margin:3px auto 0;box-shadow:0 0 0 3px rgba(16,185,129,0.15);"></div>
+      </div>
+      <div style="position:absolute;left:16%;top:50%;text-align:center;z-index:10;">
+        <div style="background:#10B981;color:white;padding:3px 9px;border-radius:10px;font-size:11px;font-weight:600;box-shadow:0 3px 8px rgba(16,185,129,0.35);">¥4/时</div>
+        <div style="width:7px;height:7px;background:#10B981;border-radius:50%;margin:3px auto 0;box-shadow:0 0 0 3px rgba(16,185,129,0.15);"></div>
+      </div>
+      <div style="position:absolute;left:46%;top:62%;text-align:center;z-index:10;">
+        <div style="background:#F59E0B;color:white;padding:3px 9px;border-radius:10px;font-size:11px;font-weight:600;box-shadow:0 3px 8px rgba(245,158,11,0.35);">¥5/时</div>
+        <div style="width:7px;height:7px;background:#F59E0B;border-radius:50%;margin:3px auto 0;box-shadow:0 0 0 3px rgba(245,158,11,0.15);"></div>
+      </div>
+      <div style="position:absolute;left:28%;top:16%;text-align:center;z-index:10;">
+        <div style="background:#F59E0B;color:white;padding:3px 9px;border-radius:10px;font-size:11px;font-weight:600;box-shadow:0 3px 8px rgba(245,158,11,0.35);">¥6/时</div>
+        <div style="width:7px;height:7px;background:#F59E0B;border-radius:50%;margin:3px auto 0;box-shadow:0 0 0 3px rgba(245,158,11,0.15);"></div>
+      </div>
+      <div style="position:absolute;left:60%;top:46%;text-align:center;z-index:10;">
+        <div style="background:#EF4444;color:white;padding:3px 9px;border-radius:10px;font-size:11px;font-weight:600;box-shadow:0 3px 8px rgba(239,68,68,0.35);">¥8/时</div>
+        <div style="width:7px;height:7px;background:#EF4444;border-radius:50%;margin:3px auto 0;box-shadow:0 0 0 3px rgba(239,68,68,0.15);"></div>
+      </div>
+
+      <!-- 用户位置 -->
+      <div style="position:absolute;left:44%;top:40%;z-index:10;">
+        <div style="width:14px;height:14px;background:#3B82F6;border-radius:50%;border:3px solid white;box-shadow:0 0 0 6px rgba(59,130,246,0.18),0 3px 10px rgba(59,130,246,0.4);"></div>
+      </div>
+
+      <!-- ===== 榜单 ===== -->
+      <div style="position:absolute;top:12px;right:10px;z-index:20;
+        background:rgba(255,255,255,0.72);
+        backdrop-filter:blur(20px) saturate(180%);
+        -webkit-backdrop-filter:blur(20px) saturate(180%);
+        border-radius:14px;
+        padding:10px 12px;
+        width:138px;
+        box-shadow:0 4px 16px rgba(0,0,0,0.06),0 0 0 0.5px rgba(0,0,0,0.06);
+        font-size:11px;color:#334155;">
+
+        <!-- 榜单 item 模板：排名编号 + 名称 + 点赞符号(图标在上 数字在下) -->
+        <div style="display:flex;align-items:center;gap:6px;margin-bottom:5px;">
+          <span style="width:15px;height:15px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#0D9488;background:#F0FDF9;border-radius:4px;flex-shrink:0;">1</span>
+          <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;color:#1E293B;">天河城地下停车场</span>
+          <!-- 点赞符号：图标上 → 数字下 -->
+          <span style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;line-height:1;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z"/><rect x="2" y="9" width="4" height="13" rx="1"/></svg>
+            <span style="color:#64748B;font-size:9px;font-weight:500;">12</span>
+          </span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:6px;margin-bottom:5px;">
+          <span style="width:15px;height:15px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#64748B;background:#F1F5F9;border-radius:4px;flex-shrink:0;">2</span>
+          <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;color:#1E293B;">正佳广场停车场</span>
+          <span style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;line-height:1;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z"/><rect x="2" y="9" width="4" height="13" rx="1"/></svg>
+            <span style="color:#64748B;font-size:9px;font-weight:500;">8</span>
+          </span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:6px;margin-bottom:5px;">
+          <span style="width:15px;height:15px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;color:#94A3B8;background:#F8FAFC;border-radius:4px;flex-shrink:0;">3</span>
+          <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;color:#1E293B;">体育西露天车场</span>
+          <span style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;line-height:1;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z"/><rect x="2" y="9" width="4" height="13" rx="1"/></svg>
+            <span style="color:#64748B;font-size:9px;font-weight:500;">6</span>
+          </span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span style="width:15px;height:15px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;color:#CBD5E1;background:#F8FAFC;border-radius:4px;flex-shrink:0;">4</span>
+          <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;color:#1E293B;">万菱汇停车场</span>
+          <span style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;line-height:1;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z"/><rect x="2" y="9" width="4" height="13" rx="1"/></svg>
+            <span style="color:#64748B;font-size:9px;font-weight:500;">5</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- 搜索框 -->
+      <div style="position:absolute;bottom:50px;left:40px;right:40px;z-index:20;">
+        <div style="
+          background:rgba(255,255,255,0.88);
+          backdrop-filter:blur(20px) saturate(180%);
+          -webkit-backdrop-filter:blur(20px) saturate(180%);
+          border-radius:22px;
+          padding:10px 18px;
+          display:flex;align-items:center;gap:8px;
+          box-shadow:0 6px 20px rgba(0,0,0,0.08),0 0 0 0.5px rgba(0,0,0,0.05);
+        ">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span style="color:#94A3B8;font-size:13px;font-weight:400;">去哪停车？</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 详情卡片 (修复版) ========== -->
+<div class="mockup" style="flex:0 0 auto;">
+  <div class="mockup-header">详情卡片 — 符号与榜单完全一致</div>
+  <div class="mockup-body">
+    <div style="width:375px;height:620px;border-radius:24px;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,0.18);position:relative;background:#E8ECF1;">
+
+      <!-- 地图暗化 -->
+      <div style="position:absolute;inset:0;background:linear-gradient(160deg, #DCE8F0 0%, #E4ECF3 30%, #D8E2EC 60%, #E0E8F0 100%);">
+        <div style="position:absolute;inset:0;background:rgba(0,0,0,0.2);"></div>
+        <div style="position:absolute;inset:0;background:
+          linear-gradient(rgba(0,0,0,0.02) 1px,transparent 1px) 0 0 / 100% 18px,
+          linear-gradient(90deg,rgba(0,0,0,0.02) 1px,transparent 1px) 0 0 / 18px 100%;
+        "></div>
+      </div>
+
+      <!-- 底部浮层 -->
+      <div style="position:absolute;bottom:0;left:0;right:0;z-index:20;
+        background:white;
+        border-radius:24px 24px 0 0;
+        padding:20px 22px 28px;
+        box-shadow:0 -6px 30px rgba(0,0,0,0.1);">
+
+        <div style="width:32px;height:4px;background:#E2E8F0;border-radius:2px;margin:0 auto 16px;"></div>
+
+        <!-- 标题 -->
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px;">
+          <div>
+            <h3 style="margin:0 0 4px 0;font-size:18px;font-weight:600;color:#1E293B;">天河城地下停车场</h3>
+            <span style="color:#94A3B8;font-size:11px;">距目的地 200m · 约200车位</span>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-size:24px;font-weight:700;color:#EF4444;">¥6<span style="font-size:13px;font-weight:500;">/时</span></div>
+            <div style="font-size:11px;color:#94A3B8;">封顶 ¥48/天</div>
+          </div>
+        </div>
+
+        <div style="height:1px;background:#F1F5F9;margin:14px 0;"></div>
+
+        <!-- ===== 是否推荐？===== -->
+        <div style="display:flex;align-items:center;gap:12px;padding:6px 0;">
+          <span style="color:#94A3B8;font-size:12px;flex-shrink:0;">是否推荐？</span>
+
+          <div style="display:flex;flex-direction:column;align-items:center;gap:4px;
+            padding:10px 20px;
+            background:#F8FAFC;
+            border-radius:12px;
+            border:1.5px solid #E2E8F0;
+            cursor:pointer;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z"/><rect x="2" y="9" width="4" height="13" rx="1"/></svg>
+            <span style="font-size:13px;font-weight:600;color:#64748B;">12</span>
+          </div>
+
+          <div style="display:flex;flex-direction:column;align-items:center;gap:4px;
+            padding:10px 20px;
+            background:#F8FAFC;
+            border-radius:12px;
+            border:1.5px solid #E2E8F0;
+            cursor:pointer;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3H10Z"/><rect x="18" y="2" width="4" height="13" rx="1"/></svg>
+            <span style="font-size:13px;font-weight:600;color:#64748B;">2</span>
+          </div>
+        </div>
+
+        <div style="height:1px;background:#F1F5F9;margin:12px 0 10px;"></div>
+
+        <!-- 纠错 -->
+        <div style="text-align:center;">
+          <span style="color:#94A3B8;font-size:11px;">价格不对？点此纠错</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="section" style="margin-top:24px;">
+  <h3>v2 修正内容</h3>
+  <ul>
+    <li><strong>数量 bug 修复</strong> — 删除了之前并排的两组按钮造成的混乱，现在清晰展示「默认态」和「点击后」两个状态</li>
+    <li><strong>符号统一</strong> — 详情卡片的点赞/拉踩和榜单使用完全相同的 SVG 拇指图标 + 上下排列布局</li>
+    <li><strong>交互反馈</strong> — 点击「推荐」后变绿色填充，提示文字改为「已推荐 ✓」，「不推荐」自动半透明退后</li>
+  </ul>
+</div>

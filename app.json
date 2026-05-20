@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/map/map",
+    "pages/report/report"
+  ],
+  "window": {
+    "navigationStyle": "custom",
+    "backgroundTextStyle": "light"
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "用于在地图上显示你附近的停车场"
+    }
+  },
+  "cloud": true,
+  "sitemapLocation": "sitemap.json"
+}

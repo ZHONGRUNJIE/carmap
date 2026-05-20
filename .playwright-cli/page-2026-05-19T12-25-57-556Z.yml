@@ -1,0 +1,215 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "广州市交通运输局网站标识" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e8]:
+          - list:
+            - listitem [ref=e9]: 手机版
+            - listitem [ref=e10]: 繁体版
+            - listitem [ref=e11]: 简体版
+            - listitem [ref=e12]: 无障碍
+          - listitem [ref=e13]: 长者版
+        - generic [ref=e14]:
+          - generic:
+            - textbox "请输入搜索关键字" [ref=e15]
+            - button [ref=e16] [cursor=pointer]
+      - list [ref=e19]:
+        - listitem [ref=e20]:
+          - link "首 页" [ref=e21] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e22]:
+          - link "信息公开" [ref=e23] [cursor=pointer]:
+            - /url: /gkmlpt/index
+        - listitem [ref=e24]:
+          - link "新闻动态" [ref=e25] [cursor=pointer]:
+            - /url: https://jtj.gz.gov.cn/xwdt/index.html
+        - listitem [ref=e26]:
+          - link "政务服务" [ref=e27] [cursor=pointer]:
+            - /url: https://www.gdzwfw.gov.cn/portal/v2/branch-hall?orgCode=MB2C91373
+        - listitem [ref=e28]:
+          - link "互动交流" [ref=e29] [cursor=pointer]:
+            - /url: http://jtj.gz.gov.cn/hdjlpt
+        - listitem [ref=e30]:
+          - link "公共交通" [ref=e31] [cursor=pointer]:
+            - /url: https://jtj.gz.gov.cn/ggjt/qyxx/
+        - listitem [ref=e32]:
+          - link "政务公告" [ref=e33] [cursor=pointer]:
+            - /url: https://jtj.gz.gov.cn/zwgg/index.html
+        - listitem [ref=e34]:
+          - link "交通专题" [ref=e35] [cursor=pointer]:
+            - /url: https://jtj.gz.gov.cn/jtzt/index.html
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - heading "交通查询" [level=2] [ref=e39]
+        - list "您已进入停车场查询同级栏目导航区。" [ref=e40]:
+          - generic [ref=e41]:
+            - listitem [ref=e42]:
+              - link "地铁查询" [ref=e43] [cursor=pointer]:
+                - /url: http://www.gzmtr.com/
+            - listitem [ref=e44]:
+              - link "铁路列车查询" [ref=e45] [cursor=pointer]:
+                - /url: http://www.12306.cn/
+            - listitem [ref=e46]:
+              - link "停车场查询" [ref=e47] [cursor=pointer]:
+                - /url: /jtcx/tcccx
+            - listitem [ref=e48]:
+              - link "机动车维修服务查询" [ref=e49] [cursor=pointer]:
+                - /url: /jtcx/jdcwx
+            - listitem [ref=e50]:
+              - link "飞机航班查询" [ref=e51] [cursor=pointer]:
+                - /url: http://www.gbiac.net/
+      - generic [ref=e52]:
+        - generic "您已进入页面访问路径导航区" [ref=e53]:
+          - text: 您现在的位置：
+          - link "首页" [ref=e54] [cursor=pointer]:
+            - /url: https://jtj.gz.gov.cn/
+          - text: ">"
+          - link "交通查询" [ref=e55] [cursor=pointer]:
+            - /url: https://jtj.gz.gov.cn/jtcx/tcccx/
+          - text: ">"
+          - link "停车场查询" [ref=e56] [cursor=pointer]:
+            - /url: https://jtj.gz.gov.cn/jtcx/tcccx
+        - generic "您已进入停车场查询视窗区。" [ref=e57]:
+          - iframe [ref=e58]:
+            - generic [ref=f1e2]:
+              - generic [ref=f1e3]:
+                - generic:
+                  - img
+                - generic [ref=f1e49]: © 2026 AutoNavi - GS(2023)4677号
+              - textbox "请输入停车场名称或地址（可模糊查询）" [ref=f1e50]
+              - generic [ref=f1e51]:
+                - list [ref=f1e52]:
+                  - listitem:
+                    - link "首页" [ref=f1e53]:
+                      - /url: "#"
+                  - listitem:
+                    - link "1" [ref=f1e54]:
+                      - /url: "#"
+                  - listitem:
+                    - link "2" [ref=f1e55] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem:
+                    - link "3" [ref=f1e56] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem:
+                    - link "4" [ref=f1e57] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem:
+                    - link "5" [ref=f1e58] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem:
+                    - link "下一页" [ref=f1e59] [cursor=pointer]:
+                      - /url: "#"
+                - list [ref=f1e60]:
+                  - listitem [ref=f1e61] [cursor=pointer]:
+                    - generic [ref=f1e62]:
+                      - heading "1. 广玻园区停车场" [level=3] [ref=f1e63]
+                      - generic [ref=f1e64]:
+                        - paragraph [ref=f1e65]: 地址：黄埔区新业路48号
+                        - paragraph [ref=f1e66]: 总泊位：122
+                        - paragraph [ref=f1e67]: 收费标准：日间：每小时2元； 夜间：每小时2元； 24小时限价：20
+                  - listitem [ref=f1e68] [cursor=pointer]:
+                    - generic [ref=f1e69]:
+                      - heading "2. 雅居乐海伦堡溪境花园停车场" [level=3] [ref=f1e70]
+                      - generic [ref=f1e71]:
+                        - paragraph [ref=f1e72]: 地址：广州市从化区江埔街迎宾大道北侧溪境花园负一层
+                        - paragraph [ref=f1e73]: 总泊位：342
+                        - paragraph [ref=f1e74]: 收费标准：日间：3元每小时； 夜间：3元每小时； 24小时限价：18
+                  - listitem [ref=f1e75] [cursor=pointer]:
+                    - generic [ref=f1e76]:
+                      - heading "3. 俊洋A.B.C区停车场" [level=3] [ref=f1e77]
+                      - generic [ref=f1e78]:
+                        - paragraph [ref=f1e79]: 地址：广州市从化城郊街北星新南区1号
+                        - paragraph [ref=f1e80]: 总泊位：250
+                        - paragraph [ref=f1e81]: 收费标准：日间：3元每小时； 夜间：3元每小时； 24小时限价：28
+                  - listitem [ref=f1e82] [cursor=pointer]:
+                    - generic [ref=f1e83]:
+                      - heading "4. 广东机械大厦停车场" [level=3] [ref=f1e84]
+                      - generic [ref=f1e85]:
+                        - paragraph [ref=f1e86]: 地址：越秀区越华路185号
+                        - paragraph [ref=f1e87]: 总泊位：55
+                        - paragraph [ref=f1e88]: 收费标准：日间：16元/小时； 夜间：22:00-8:00,10元； 24小时限价：128
+                  - listitem [ref=f1e89] [cursor=pointer]:
+                    - generic [ref=f1e90]:
+                      - heading "5. 广东省民政厅机关大院停车场" [level=3] [ref=f1e91]
+                      - generic [ref=f1e92]:
+                        - paragraph [ref=f1e93]: 地址：广州市越华路118号
+                        - paragraph [ref=f1e94]: 总泊位：51
+                        - paragraph [ref=f1e95]: 收费标准：日间：2元/小时（6元封顶）； 夜间：2元/小时（6元封顶）； 24小时限价：12
+                  - listitem [ref=f1e96] [cursor=pointer]:
+                    - generic [ref=f1e97]:
+                      - heading "6. 广州交易广场停车场" [level=3] [ref=f1e98]
+                      - generic [ref=f1e99]:
+                        - paragraph [ref=f1e100]: 地址：广州市越秀区北京街东风中路268号
+                        - paragraph [ref=f1e101]: 总泊位：160
+                        - paragraph [ref=f1e102]: 收费标准：日间：8:00-22:00时 4元/15分钟； 夜间：22:00-次日8:00时 1元/15分钟，最高限价10元； 24小时限价：128
+                  - listitem [ref=f1e103] [cursor=pointer]:
+                    - generic [ref=f1e104]:
+                      - heading "7. 恒鑫御园停车场" [level=3] [ref=f1e105]
+                      - generic [ref=f1e106]:
+                        - paragraph [ref=f1e107]: 地址：广州市解放北路682号
+                        - paragraph [ref=f1e108]: 总泊位：3
+                        - paragraph [ref=f1e109]: 收费标准：日间：4元/小时； 夜间：4元/小时； 24小时限价：24
+                  - listitem [ref=f1e110] [cursor=pointer]:
+                    - generic [ref=f1e111]:
+                      - heading "8. 广东雅兰酒店有限公司停车场" [level=3] [ref=f1e112]
+                      - generic [ref=f1e113]:
+                        - paragraph [ref=f1e114]: 地址：广州市越华路116号
+                        - paragraph [ref=f1e115]: 总泊位：11
+                        - paragraph [ref=f1e116]: 收费标准：日间：8:00-22:00 5元/半小时； 夜间：22:00-次日8:00 10元/次； 24小时限价：80
+                  - listitem [ref=f1e117] [cursor=pointer]:
+                    - generic [ref=f1e118]:
+                      - heading "9. 少泉停车场" [level=3] [ref=f1e119]
+                      - generic [ref=f1e120]:
+                        - paragraph [ref=f1e121]: 地址：从化区街口街高地村14号101房
+                        - paragraph [ref=f1e122]: 总泊位：26
+                        - paragraph [ref=f1e123]: 收费标准：日间：每小时5元； 夜间：每小时5元； 24小时限价：30
+                  - listitem [ref=f1e124] [cursor=pointer]:
+                    - generic [ref=f1e125]:
+                      - heading "10. 新卫停车场" [level=3] [ref=f1e126]
+                      - generic [ref=f1e127]:
+                        - paragraph [ref=f1e128]: 地址：广州市越秀区连新路5号
+                        - paragraph [ref=f1e129]: 总泊位：58
+                        - paragraph [ref=f1e130]: 收费标准：日间：5座小型汽车8:00-22:00,10元/小时（封顶60元）； 夜间：5座小型汽车22:00-8:00,5元/小时（封顶20元）； 24小时限价：80
+    - generic "您已进入网站标识与版权信息视窗区" [ref=e59]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - link "网站首页" [ref=e63] [cursor=pointer]:
+            - /url: /
+          - text: "|"
+          - link "关于我们" [ref=e64] [cursor=pointer]:
+            - /url: https://jtj.gz.gov.cn/gywz/gywm/content/post_7868985.html
+          - text: "|"
+          - link "网站地图" [ref=e65] [cursor=pointer]:
+            - /url: https://jtj.gz.gov.cn/gywz/wzdt/index.html
+        - generic [ref=e66]:
+          - link [ref=e69] [cursor=pointer]:
+            - /url: https://bszs.conac.cn/sitename?method=show&id=0B557CB885912E6CE053012819AC376F
+            - img [ref=e70]
+          - generic [ref=e71]:
+            - text: Copyright © 广州市交通运输局 版权所有 All Right Reserved 联系方式：020-12345
+            - text: 网站标识码：4401000029
+            - link "粤公网安备 44010602013506号" [ref=e72] [cursor=pointer]:
+              - /url: https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602013506
+              - img [ref=e73]
+              - text: 粤公网安备 44010602013506号
+            - link "粤ICP备19161716号-1" [ref=e74] [cursor=pointer]:
+              - /url: https://beian.miit.gov.cn/
+            - text: 欢迎访问!你是第
+            - generic [ref=e75]: "26542646"
+            - text: 位访问者
+    - generic "您已进入右侧浮动工具栏服务区，本区域包含微信公众号二维码、官方微博二维码、“穗好办”APP下载服务、广州12345政务服务便民热线、分享栏、返回顶部。" [ref=e76]:
+      - list [ref=e78]:
+        - listitem [ref=e79]:
+          - generic "微信公众号" [ref=e80] [cursor=pointer]
+        - listitem [ref=e81]:
+          - link "官方微博" [ref=e82] [cursor=pointer]:
+            - /url: https://m.weibo.cn/u/2606568840?from=singlemessage&isappinstalled=0
+        - listitem [ref=e83]:
+          - generic "广州12345" [ref=e84] [cursor=pointer]
+        - listitem [ref=e85]:
+          - link "返回顶部" [ref=e86] [cursor=pointer]:
+            - /url: javascript:scroll(0,0);
+  - img [ref=e87]

@@ -1,0 +1,29 @@
+<view class="report-page">
+  <view class="report-nav">
+    <view class="back-btn" bindtap="goBack">
+      <view class="back-icon" />
+    </view>
+    <text class="report-nav-title">价格纠错</text>
+  </view>
+
+  <view class="report-card">
+    <view class="report-label">停车场</view>
+    <view class="report-name">{{parkingName}}</view>
+
+    <view class="report-label">当前价格</view>
+    <view class="current-price">¥{{currentRate}}/时</view>
+
+    <view class="report-label">实际价格（元/时）</view>
+    <input
+      class="price-input"
+      type="digit"
+      placeholder="输入实际价格"
+      value="{{reportedRate}}"
+      bindinput="onRateInput"
+    />
+
+    <button class="submit-btn" bindtap="onSubmit">提交纠错</button>
+  </view>
+
+  <view class="report-hint">你的反馈将帮助其他车主找到更准确的价格信息</view>
+</view>

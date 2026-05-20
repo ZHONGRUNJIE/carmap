@@ -1,0 +1,358 @@
+<style>
+/* Font */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
+</style>
+
+<h2>界面设计重制 — "城市夜行"</h2>
+<p class="subtitle">毛玻璃质感 + 精致点赞交互符号 + 统一设计语言</p>
+
+<div style="display:flex;gap:24px;justify-content:center;flex-wrap:wrap;align-items:flex-start;">
+
+<!-- ========== 主界面 ========== -->
+<div class="mockup" style="flex:0 0 auto;">
+  <div class="mockup-header">主界面</div>
+  <div class="mockup-body">
+    <div style="width:375px;height:620px;border-radius:24px;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,0.18);position:relative;background:#E8ECF1;">
+
+      <!-- 地图区域 -->
+      <div style="position:absolute;inset:0;background:linear-gradient(160deg, #DCE8F0 0%, #E4ECF3 30%, #D8E2EC 60%, #E0E8F0 100%);">
+        <!-- 地图纹理 -->
+        <div style="position:absolute;inset:0;background:
+          linear-gradient(rgba(0,0,0,0.02) 1px,transparent 1px) 0 0 / 100% 18px,
+          linear-gradient(90deg,rgba(0,0,0,0.02) 1px,transparent 1px) 0 0 / 18px 100%;
+        "></div>
+        <!-- 道路 -->
+        <div style="position:absolute;top:0;left:0;right:0;bottom:0;">
+          <div style="position:absolute;top:48%;left:0;right:0;height:32px;background:rgba(255,255,255,0.5);box-shadow:0 1px 2px rgba(0,0,0,0.04);"></div>
+          <div style="position:absolute;top:0;bottom:0;left:38%;width:32px;background:rgba(255,255,255,0.5);box-shadow:1px 0 2px rgba(0,0,0,0.04);"></div>
+          <div style="position:absolute;top:0;bottom:0;left:62%;width:24px;background:rgba(255,255,255,0.4);box-shadow:1px 0 2px rgba(0,0,0,0.03);"></div>
+        </div>
+        <!-- 绿地 -->
+        <div style="position:absolute;left:8%;top:12%;width:70px;height:60px;background:rgba(180,210,170,0.3);border-radius:40px 8px 8px 8px;"></div>
+        <div style="position:absolute;right:10%;bottom:20%;width:90px;height:75px;background:rgba(180,210,170,0.25);border-radius:8px 40px 40px 8px;"></div>
+      </div>
+
+      <!-- 名称角标 -->
+      <div style="position:absolute;top:14px;left:14px;color:rgba(0,0,0,0.25);font-size:10px;font-weight:400;letter-spacing:0.8px;z-index:10;">
+        广州停车助手
+      </div>
+
+      <!-- ===== 停车场标记点 ===== -->
+      <!-- ¥3 -->
+      <div style="position:absolute;left:52%;top:26%;text-align:center;z-index:10;">
+        <div style="background:#10B981;color:white;padding:3px 9px;border-radius:10px;font-size:11px;font-weight:600;white-space:nowrap;box-shadow:0 3px 8px rgba(16,185,129,0.35);">¥3/时</div>
+        <div style="width:7px;height:7px;background:#10B981;border-radius:50%;margin:3px auto 0;box-shadow:0 0 0 3px rgba(16,185,129,0.15);"></div>
+      </div>
+      <!-- ¥4 -->
+      <div style="position:absolute;left:16%;top:50%;text-align:center;z-index:10;">
+        <div style="background:#10B981;color:white;padding:3px 9px;border-radius:10px;font-size:11px;font-weight:600;white-space:nowrap;box-shadow:0 3px 8px rgba(16,185,129,0.35);">¥4/时</div>
+        <div style="width:7px;height:7px;background:#10B981;border-radius:50%;margin:3px auto 0;box-shadow:0 0 0 3px rgba(16,185,129,0.15);"></div>
+      </div>
+      <!-- ¥5 -->
+      <div style="position:absolute;left:46%;top:62%;text-align:center;z-index:10;">
+        <div style="background:#F59E0B;color:white;padding:3px 9px;border-radius:10px;font-size:11px;font-weight:600;white-space:nowrap;box-shadow:0 3px 8px rgba(245,158,11,0.35);">¥5/时</div>
+        <div style="width:7px;height:7px;background:#F59E0B;border-radius:50%;margin:3px auto 0;box-shadow:0 0 0 3px rgba(245,158,11,0.15);"></div>
+      </div>
+      <!-- ¥6 -->
+      <div style="position:absolute;left:28%;top:16%;text-align:center;z-index:10;">
+        <div style="background:#F59E0B;color:white;padding:3px 9px;border-radius:10px;font-size:11px;font-weight:600;white-space:nowrap;box-shadow:0 3px 8px rgba(245,158,11,0.35);">¥6/时</div>
+        <div style="width:7px;height:7px;background:#F59E0B;border-radius:50%;margin:3px auto 0;box-shadow:0 0 0 3px rgba(245,158,11,0.15);"></div>
+      </div>
+      <!-- ¥8 -->
+      <div style="position:absolute;left:60%;top:46%;text-align:center;z-index:10;">
+        <div style="background:#EF4444;color:white;padding:3px 9px;border-radius:10px;font-size:11px;font-weight:600;white-space:nowrap;box-shadow:0 3px 8px rgba(239,68,68,0.35);">¥8/时</div>
+        <div style="width:7px;height:7px;background:#EF4444;border-radius:50%;margin:3px auto 0;box-shadow:0 0 0 3px rgba(239,68,68,0.15);"></div>
+      </div>
+
+      <!-- 用户位置 -->
+      <div style="position:absolute;left:44%;top:40%;z-index:10;">
+        <div style="width:14px;height:14px;background:#3B82F6;border-radius:50%;border:3px solid white;box-shadow:0 0 0 6px rgba(59,130,246,0.18),0 3px 10px rgba(59,130,246,0.4);"></div>
+      </div>
+
+      <!-- ===== 好评榜 - 毛玻璃 ===== -->
+      <div style="position:absolute;top:12px;right:10px;z-index:20;
+        background:rgba(255,255,255,0.72);
+        backdrop-filter:blur(20px) saturate(180%);
+        -webkit-backdrop-filter:blur(20px) saturate(180%);
+        border-radius:14px;
+        padding:10px 12px;
+        width:138px;
+        box-shadow:0 4px 16px rgba(0,0,0,0.06),0 0 0 0.5px rgba(0,0,0,0.06);
+        font-size:11px;color:#334155;">
+
+        <div style="display:flex;align-items:center;gap:6px;margin-bottom:5px;">
+          <span style="width:15px;height:15px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#0D9488;background:#F0FDF9;border-radius:4px;flex-shrink:0;">1</span>
+          <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;color:#1E293B;">天河城地下停车场</span>
+          <span style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;gap:1px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z"/><rect x="2" y="9" width="4" height="13" rx="1"/></svg>
+            <span style="color:#64748B;font-size:9px;font-weight:500;">12</span>
+          </span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;margin-bottom:5px;">
+          <span style="width:15px;height:15px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#64748B;background:#F1F5F9;border-radius:4px;flex-shrink:0;">2</span>
+          <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;color:#1E293B;">正佳广场停车场</span>
+          <span style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;gap:1px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z"/><rect x="2" y="9" width="4" height="13" rx="1"/></svg>
+            <span style="color:#64748B;font-size:9px;font-weight:500;">8</span>
+          </span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;margin-bottom:5px;">
+          <span style="width:15px;height:15px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;color:#94A3B8;background:#F8FAFC;border-radius:4px;flex-shrink:0;">3</span>
+          <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;color:#1E293B;">体育西露天车场</span>
+          <span style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;gap:1px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z"/><rect x="2" y="9" width="4" height="13" rx="1"/></svg>
+            <span style="color:#64748B;font-size:9px;font-weight:500;">6</span>
+          </span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span style="width:15px;height:15px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;color:#CBD5E1;background:#F8FAFC;border-radius:4px;flex-shrink:0;">4</span>
+          <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;color:#1E293B;">万菱汇停车场</span>
+          <span style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;gap:1px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z"/><rect x="2" y="9" width="4" height="13" rx="1"/></svg>
+            <span style="color:#64748B;font-size:9px;font-weight:500;">5</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- ===== 搜索框 - 毛玻璃 ===== -->
+      <div style="position:absolute;bottom:50px;left:40px;right:40px;z-index:20;">
+        <div style="
+          background:rgba(255,255,255,0.88);
+          backdrop-filter:blur(20px) saturate(180%);
+          -webkit-backdrop-filter:blur(20px) saturate(180%);
+          border-radius:22px;
+          padding:10px 18px;
+          display:flex;align-items:center;gap:8px;
+          box-shadow:0 6px 20px rgba(0,0,0,0.08),0 0 0 0.5px rgba(0,0,0,0.05);
+        ">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span style="color:#94A3B8;font-size:13px;font-weight:400;">去哪停车？</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 详情卡片 ========== -->
+<div class="mockup" style="flex:0 0 auto;">
+  <div class="mockup-header">底部详情卡片 — 重点：全新的点赞/拉踩设计</div>
+  <div class="mockup-body">
+    <div style="width:375px;height:620px;border-radius:24px;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,0.18);position:relative;background:#E8ECF1;">
+
+      <!-- 地图区域 (暗化) -->
+      <div style="position:absolute;inset:0;background:linear-gradient(160deg, #DCE8F0 0%, #E4ECF3 30%, #D8E2EC 60%, #E0E8F0 100%);">
+        <div style="position:absolute;inset:0;background:rgba(0,0,0,0.2);"></div>
+        <div style="position:absolute;inset:0;background:
+          linear-gradient(rgba(0,0,0,0.02) 1px,transparent 1px) 0 0 / 100% 18px,
+          linear-gradient(90deg,rgba(0,0,0,0.02) 1px,transparent 1px) 0 0 / 18px 100%;
+        "></div>
+      </div>
+
+      <!-- ===== 底部详情浮层 ===== -->
+      <div style="position:absolute;bottom:0;left:0;right:0;z-index:20;
+        background:white;
+        border-radius:24px 24px 0 0;
+        padding:20px 22px 28px;
+        box-shadow:0 -6px 30px rgba(0,0,0,0.1);">
+
+        <!-- 拖拽条 -->
+        <div style="width:32px;height:4px;background:#E2E8F0;border-radius:2px;margin:0 auto 16px;"></div>
+
+        <!-- 标题行 -->
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px;">
+          <div>
+            <h3 style="margin:0 0 4px 0;font-size:18px;font-weight:600;color:#1E293B;">天河城地下停车场</h3>
+            <span style="color:#94A3B8;font-size:11px;">距目的地 200m · 约200车位</span>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-size:24px;font-weight:700;color:#EF4444;">¥6<span style="font-size:13px;font-weight:500;">/时</span></div>
+            <div style="font-size:11px;color:#94A3B8;">封顶 ¥48/天</div>
+          </div>
+        </div>
+
+        <!-- 分隔线 -->
+        <div style="height:1px;background:#F1F5F9;margin:14px 0;"></div>
+
+        <!-- ===== 重点：全新点赞/拉踩设计 ===== -->
+        <div style="display:flex;align-items:center;gap:8px;padding:4px 0;">
+          <span style="color:#64748B;font-size:12px;font-weight:400;flex-shrink:0;">是否推荐？</span>
+
+          <!-- 推荐按钮 -->
+          <div style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+            padding:12px 0;
+            background:#F8FAFC;
+            border-radius:14px;
+            cursor:pointer;
+            border:1.5px solid #E2E8F0;
+            transition:all 0.2s ease;">
+            <!-- 点赞图标 — CSS绘制 -->
+            <div style="position:relative;width:20px;height:20px;display:flex;align-items:center;justify-content:center;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <!-- 拇指主体 -->
+                <path d="M7 22V11M2 13v7a2 2 0 0 0 2 2h3l4-9V4a1 1 0 0 1 1-1h1a3 3 0 0 1 3 3v4h4.5a2 2 0 0 1 1.9 2.5l-1.5 6A2 2 0 0 1 19 20h-3" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- 拇指底部横块 -->
+                <rect x="2" y="9" width="4" height="12" rx="1" stroke="#94A3B8" stroke-width="1.8"/>
+              </svg>
+            </div>
+            <span style="font-size:14px;font-weight:600;color:#64748B;">12</span>
+          </div>
+
+          <!-- 不推荐按钮 -->
+          <div style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+            padding:12px 0;
+            background:#F8FAFC;
+            border-radius:14px;
+            cursor:pointer;
+            border:1.5px solid #E2E8F0;
+            transition:all 0.2s ease;">
+            <div style="position:relative;width:20px;height:20px;display:flex;align-items:center;justify-content:center;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M17 2v11m5-2v7a2 2 0 0 1-2 2h-3l-4-9V4a1 1 0 0 0-1-1h-1a3 3 0 0 0-3 3v4H3.5a2 2 0 0 0-1.9 2.5l1.5 6A2 2 0 0 0 5 20h3" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="18" y="2" width="4" height="12" rx="1" stroke="#94A3B8" stroke-width="1.8"/>
+              </svg>
+            </div>
+            <span style="font-size:14px;font-weight:600;color:#64748B;">2</span>
+          </div>
+        </div>
+
+        <!-- 点击后推荐态(模拟) -->
+        <div style="display:flex;align-items:center;gap:8px;padding:4px 0;margin-top:8px;">
+          <!-- 已推荐 -->
+          <div style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+            padding:12px 0;
+            background:#F0FDF9;
+            border-radius:14px;
+            cursor:pointer;
+            border:1.5px solid #10B981;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#10B981">
+              <path d="M7 22V11M2 13v7a2 2 0 0 0 2 2h3l4-9V4a1 1 0 0 1 1-1h1a3 3 0 0 1 3 3v4h4.5a2 2 0 0 1 1.9 2.5l-1.5 6A2 2 0 0 1 19 20h-3" stroke="#10B981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="2" y="9" width="4" height="12" rx="1" fill="#10B981"/>
+            </svg>
+            <span style="font-size:14px;font-weight:600;color:#059669;">13</span>
+          </div>
+          <!-- 未选中 -->
+          <div style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+            padding:12px 0;
+            background:#F8FAFC;
+            border-radius:14px;
+            cursor:pointer;
+            border:1.5px solid #E2E8F0;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M17 2v11m5-2v7a2 2 0 0 1-2 2h-3l-4-9V4a1 1 0 0 0-1-1h-1a3 3 0 0 0-3 3v4H3.5a2 2 0 0 0-1.9 2.5l1.5 6A2 2 0 0 0 5 20h3" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="18" y="2" width="4" height="12" rx="1" stroke="#94A3B8" stroke-width="1.8"/>
+            </svg>
+            <span style="font-size:14px;font-weight:600;color:#64748B;">2</span>
+          </div>
+        </div>
+
+        <!-- 备注文字 -->
+        <div style="text-align:center;margin-top:4px;">
+          <span style="color:#CBD5E1;font-size:10px;">点击后变绿表示已推荐</span>
+        </div>
+
+        <!-- 分隔线 -->
+        <div style="height:1px;background:#F1F5F9;margin:14px 0 10px;"></div>
+
+        <!-- 纠错入口 -->
+        <div style="text-align:center;">
+          <span style="color:#94A3B8;font-size:11px;cursor:pointer;">价格不对？点此纠错</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- ===== 单独展示点赞/拉踩组件 ===== -->
+<div class="section" style="margin-top:24px;">
+  <h3>点赞 / 拉踩 组件详情</h3>
+  <p class="subtitle" style="margin-bottom:20px;">小程序中实际使用的交互符号 — 精致、克制、有反馈</p>
+
+  <div style="display:flex;gap:20px;justify-content:center;flex-wrap:wrap;">
+
+    <!-- 未激活态 -->
+    <div class="mockup" style="flex:0 0 auto;">
+      <div class="mockup-header">未激活 · 双按钮并列</div>
+      <div class="mockup-body" style="padding:28px 24px;">
+        <div style="display:flex;gap:14px;align-items:center;">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:6px;
+            padding:16px 28px;
+            background:#F8FAFC;
+            border-radius:16px;
+            border:2px solid #E2E8F0;
+            cursor:pointer;
+            transition:all 0.2s ease;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z"/>
+              <rect x="2" y="9" width="4" height="13" rx="1"/>
+            </svg>
+            <span style="font-size:15px;font-weight:600;color:#64748B;">推荐</span>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:6px;
+            padding:16px 28px;
+            background:#F8FAFC;
+            border-radius:16px;
+            border:2px solid #E2E8F0;
+            cursor:pointer;
+            transition:all 0.2s ease;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3H10Z"/>
+              <rect x="18" y="2" width="4" height="13" rx="1"/>
+            </svg>
+            <span style="font-size:15px;font-weight:600;color:#64748B;">不推荐</span>
+          </div>
+        </div>
+        <p style="text-align:center;margin-top:12px;color:#94A3B8;font-size:11px;">拇指轮廓线条，灰色调，安静不抢戏</p>
+      </div>
+    </div>
+
+    <!-- 已激活-推荐 -->
+    <div class="mockup" style="flex:0 0 auto;">
+      <div class="mockup-header">已点击 · 「推荐」激活态</div>
+      <div class="mockup-body" style="padding:28px 24px;">
+        <div style="display:flex;gap:14px;align-items:center;">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:6px;
+            padding:16px 28px;
+            background:#ECFDF5;
+            border-radius:16px;
+            border:2px solid #10B981;
+            cursor:pointer;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="#10B981" stroke="#10B981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z" fill="#10B981"/>
+              <rect x="2" y="9" width="4" height="13" rx="1" fill="#10B981"/>
+            </svg>
+            <span style="font-size:15px;font-weight:700;color:#059669;">推荐</span>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:6px;
+            padding:16px 28px;
+            background:#F8FAFC;
+            border-radius:16px;
+            border:2px solid #E2E8F0;
+            cursor:pointer;
+            opacity:0.5;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3H10Z"/>
+              <rect x="18" y="2" width="4" height="13" rx="1"/>
+            </svg>
+            <span style="font-size:15px;font-weight:600;color:#64748B;">不推荐</span>
+          </div>
+        </div>
+        <p style="text-align:center;margin-top:12px;color:#059669;font-size:11px;">点击后绿色实心填充 + 边框，另一侧半透明退后</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" style="margin-top:24px;">
+  <h3>设计亮点</h3>
+  <ul>
+    <li><strong>点赞/拉踩符号</strong> — 重新绘制，拇指轮廓更精致饱满，圆角更柔和，线条粗细一致</li>
+    <li><strong>双态设计</strong> — 未激活灰色轮廓，激活后绿色填充+深绿描边，反馈明确</li>
+    <li><strong>互斥视觉</strong> — 点「推荐」后，「不推荐」自动半透明退后，用户清楚知道自己的选择</li>
+    <li><strong>榜单</strong> — 白色毛玻璃面板，第一名用绿色高亮排名编号，和推荐色一致</li>
+    <li><strong>搜索框</strong> — 毛玻璃材质，放大镜改为真实 search SVG</li>
+    <li><strong>整体调色</strong> — 从杂乱的红/橙/绿统一为 emerald green + warm amber + slate gray</li>
+  </ul>
+</div>
